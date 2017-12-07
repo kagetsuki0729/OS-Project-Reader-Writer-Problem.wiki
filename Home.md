@@ -7,6 +7,9 @@ Welcome to the OS-Project-Reader-Writer-Problem wiki!
 * generate in _waitingList_ and wait for _start_
 * is started and wait for _notify_ or lock release
 * get lock and start working
+
+***
+
 ## SystemControl.py
 ### getRandomInterval(_lam_)
 * return exponential distribution time<br/>
@@ -21,3 +24,5 @@ Welcome to the OS-Project-Reader-Writer-Problem wiki!
 * start the thread which has priority or there is no threads start at that time
 * if _counter_>=_starveThreshold_ then store _currentThreadNumber_ and do _avoidStarvation_
 ***
+## Book.py
+Use _condition_ to protect critical section
