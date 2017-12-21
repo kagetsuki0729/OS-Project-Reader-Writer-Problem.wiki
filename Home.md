@@ -4,9 +4,9 @@ Welcome to the OS-Project-Reader-Writer-Problem wiki!
 
 # Design Flow
 ## Status of Reader/Writer threads
-* generate in _waitingList_ and wait for _start_
-* is started and wait for _notify_ or lock release
-* get lock and start working
+1. generate in _waitingList_ and wait for _start_
+2. is started and wait for _notify_ or lock release
+3. get lock and start working
 
 ***
 
@@ -25,4 +25,10 @@ Welcome to the OS-Project-Reader-Writer-Problem wiki!
 * if _counter_>=_starveThreshold_ then store _currentThreadNumber_ and do _avoidStarvation_
 ***
 ## Book.py
-Use _condition_ to protect critical section
+Use _condition_  - _condR condW_ to protect critical section
+**<br>Reader:**
+<br>If there is a writer in status3 then wait 
+<br>If there is no reader in status3 then notify writer
+**<br>Writer:**
+<br>If there is a writer or reader in status3 then wait
+<br>If the _priority_ is _Reader_ or the _priority_ is _Writer_ but no writer is waiting, then notify reader
