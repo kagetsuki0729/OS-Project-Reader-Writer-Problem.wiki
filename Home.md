@@ -13,7 +13,7 @@ Welcome to the OS-Project-Reader-Writer-Problem wiki!
 ## SystemControl.py
 ### getRandomInterval(_lam_)
 * return exponential distribution time<br/>
-* _lam_: the number of progress start in a time unit
+* _lam_: 10 * the desired mean time
 ### avoidStarvation(_currentThreadNumber_)
 * wait until all starting threads done
 * start the threads which is waiting and _id_ is less than _currentThreadNumber_
